@@ -1,0 +1,31 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [
+    "typescript"
+  ],
+  "env": {
+    "builtin": true,
+    "browser": false,
+    "node": true,
+    "mocha": true,
+    "es6": true
+  },
+  "rules": {
+    "no-useless-escape": "warn",
+    "no-useless-return": "warn",
+    "prefer-promise-reject-errors": "off",
+    "no-console": "off",
+    "explicit-module-boundary-types": "warn",
+    "handle-callback-err": "warn",
+    "no-unused-vars": [
+      "warn",
+      {
+        "varsIgnorePattern": "^_",
+        "argsIgnorePattern": "^_"
+      }
+    ],
+    "curly": [
+      "warn"
+    ],
+  },
+}
